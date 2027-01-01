@@ -24,7 +24,7 @@ export async function install(url: string, version = 'latest') {
       responseType: "arraybuffer",
     });
 
-    await Bun.write(join(homedir(), "Downloads", name), data, { createPath: false });
+    await Bun.write(join(homedir(), "Applications", name), data, { createPath: false });
     addPackage(name, version, filePath)
 
     spinner.succeed(`Установлено ${name}`);

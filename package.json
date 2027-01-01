@@ -13,9 +13,8 @@
     "kTech": "./index.ts"
   },
   "scripts": {
-    "server": "bun server/index.ts",
-    "kTech": "bun index.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "ktech": "bun index.ts",
+    "compile": "bun build ./index.ts --compile --outfile dist/ktech"
   },
   "dependencies": {
     "@hono/bun": "^1.0.3",
