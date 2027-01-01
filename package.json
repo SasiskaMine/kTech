@@ -1,0 +1,38 @@
+{
+  "name": "kiwiprojecttech",
+  "version": "1.0.0",
+  "description": "Package manager for all platforms",
+  "keywords": [
+    "kTech"
+  ],
+  "license": "MIT",
+  "author": "KirillAnurov",
+  "type": "module",
+  "main": "index.ts",
+  "bin": {
+    "kTech": "./index.ts"
+  },
+  "scripts": {
+    "server": "bun server/index.ts",
+    "kTech": "bun index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@hono/bun": "^1.0.3",
+    "@types/typescript": "^0.4.29",
+    "axios": "^1.23.0",
+    "commander": "^15.1.0",
+    "hono": "^5.0.7",
+    "ora": "^10.0.0",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.6",
+    "@types/node": "^26.6.12",
+    "@types/bun": "latest"
+  },
+  "private": true,
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
