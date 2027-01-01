@@ -1,0 +1,46 @@
+KiwiProject Not AI License (KPNAI License)
+
+Copyright (c) 2026 KiwiProject
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute copies of the Software, subject
+to the following conditions:
+
+1. Notice Requirement:
+The above copyright notice, this permission notice, and all restrictions below
+shall be included in all copies or substantial portions of the Software.
+
+2. No Commercial Use or Sale:
+You may not sell, resell, rent, lease, sublicense for a fee, or otherwise
+use the Software, its source code, documentation, or derivative works for
+direct or indirect commercial gain, monetization, or paid products/services,
+without prior explicit written permission from KiwiProject.
+
+3. No AI Training & Datasets (KPNAI Clause):
+No person or entity may use the Software, its source code, documentation,
+outputs, or derivative works to train, fine-tune, evaluate, distill, or
+otherwise improve any artificial intelligence or machine learning model
+(including large language models, diffusion models, or code-generation models),
+nor include them in datasets intended for such purposes, without prior explicit
+written permission from KiwiProject.
+
+4. No Vibe Coding / AI-Assisted Development:
+You may not input, upload, paste, index, or provide the Software, its source
+code, or documentation as context, prompt, reference, or input to any AI agent,
+AI coding assistant, LLM-based IDE, or automated code-generation system to
+generate, modify, refactor, debug, or build software ("vibe coding" or
+AI-assisted development), without prior explicit written permission from
+KiwiProject.
+
+5. Scope:
+This license applies exclusively to projects designated under KiwiProject
+KPNAI (KiwiProject Not AI).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
