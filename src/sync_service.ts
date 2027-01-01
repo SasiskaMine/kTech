@@ -11,8 +11,8 @@
 
 import axios from 'axios'
 import ora from 'ora'
-const server_list_url = 'http://127.0.0.1:3000/list.json'
-const server_latest_url = 'http://127.0.0.1:3000/latest.json'
+const server_list_url = 'http://191.44.45.244:3050/list.json'
+const server_latest_url = 'http://191.44.45.244:3050/latest.json'
 
 
 export async function get_list() {
@@ -40,7 +40,7 @@ export async function checkUpdate(ver: number) {
     if (data.newVer === ver) {
       spinner.succeed('У вас последняя версия kTech')
     } else {
-      spinner.warn('У вас старая версия kTech. Если хотите обновить введите ktech i ktech .')
+      spinner.warn('У вас старая версия kTech.')
     }
   } catch {
     spinner.fail('Неудалось проверить версию kTech.')
