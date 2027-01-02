@@ -24,10 +24,17 @@ cli утилита для установки програм KiwiProject быст
   Необходим Bun или скачайте исполняемый файл из Release.
   ___
   kTech нацелен на MacOS , работа на Windows или Linux не обещаем.
+  ### Запуск из исходников
   ```bash
   git clone https://github.com/SasiskaMine/kTech.git
   cd kTech
   bun index.ts check
+  bun compile
+  ```
+  После `Bun compile` зайдите в папку dist и так вы получите исполняемый файл ktech
+  ### Установка через скрипт
+  ```bash 
+  sh <(curl -fsSL https://raw.githubusercontent.com/SasiskaMine/kTech/refs/heads/main/macos_install.sh) 
   ```
 ## Команды 
  
