@@ -36,9 +36,16 @@ export const logo = [
 
 
 
-const ver = 10 // 10 = 1.0 = 1 = 1. , 0 = .0
+const ver = 11 // 10 = 1.0 = 1 = 1. , 0 = .0
 
-
+function checkRoot() {
+  const spinner = ora('Проверка прав доступа').start()
+  if (process.getuid && process.getuid() !== 0) {
+    spinner.fail('Ошибка доступа: нужен sudo и без него никак. Sudo это важно. sudo ktech')
+    process.exit(1);
+  }
+  spinner.succeed('sudo')
+}
 
 
 program
@@ -51,6 +58,7 @@ program
   .alias('i')
   .argument('<pkg>', 'Введите идентификатор пакета. Enter the package identifier.')
   .action(async (pkg: string) => {
+    checkRoot()
     await checkUpdate(ver)
     const list = await get_list()
     const url = list?.[pkg]?.path
@@ -67,6 +75,7 @@ program
   .alias('rm')
   .argument('<pkg>', 'Введите идентификатор пакета. Enter the package identifier.')
   .action(async (pkg: string) => {
+    checkRoot()
     const list = await get_list()
     const url = list?.[pkg]?.path
     if (!url) {

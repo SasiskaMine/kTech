@@ -19,7 +19,10 @@ export async function remove(url: string) {
   const spinner = ora(`Удаление ${name}`).start();
 
   try {
-    await Bun.file(join(homedir(), "Applications", name)).delete();
+    const file = Bun.file(join("/Applications", name));
+    if (await file.exists()) {
+      await file.delete();
+      }
     removePackage(name)
     spinner.succeed(`Удалено ${name}`);
   } catch (error) {

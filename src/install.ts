@@ -17,14 +17,14 @@ import { addPackage } from "./local";
 
 export async function install(url: string, version = 'latest') {
   const name = basename(new URL(url).pathname);
-  const filePath = join(homedir(), "Downloads", name);
+  const filePath = join("/Applications", name);
   const spinner = ora(`Установка ${name}`).start();
   try {
     const { data } = await axios.get(url, {
       responseType: "arraybuffer",
     });
 
-    await Bun.write(join(homedir(), "Applications", name), data, { createPath: false });
+    await Bun.write(filePath, data, { createPath: false });
     addPackage(name, version, filePath)
 
     spinner.succeed(`Установлено ${name}`);
