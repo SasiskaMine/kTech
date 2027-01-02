@@ -33,7 +33,7 @@ cli утилита для установки програм KiwiProject быст
  
 | Команда | Сокращение | Описание |
 | :--- | :--- | :--- |
-| `bun index.ts install <ПАКЕТ>` | `bun index.ts i <ПАКЕТ>` | Установка пакета |
-| `bun index.ts remove <ПАКЕТ>` | `bun index.ts rm <ПАКЕТ>` | Удаление пакета |
-| `bun index.ts check` | `bun index.ts ch` | Проверка доступа к Units |
-| `bun index.ts list` | `bun index.ts ls` | Просмотр установленных пакетов |
+| `ktech install <ПАКЕТ>` | `ktech i <ПАКЕТ>` | Установка пакета |
+| `ktech remove <ПАКЕТ>` | `ktech rm <ПАКЕТ>` | Удаление пакета |
+| `ktech check` | `ktech ch` | Проверка доступа к Units |
+| `ktech list` | `ktech ls` | Просмотр установленных пакетов |
